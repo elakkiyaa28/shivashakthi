@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spiritual Us</title>
+    <link rel="icon" href="1119144576275299360.jpg">
+</head>
+<body bgcolor="MistyRose">
+<br>
+<center><H1>SPIRITUAL US✨</H1></center>
+<center><h3>GOD IS YOU, AND LIVES WITHIN YOU🪔</h3></center>
+<br>
+    <Hr></Hr>
+   <center><P>God is in everything!! <br> In your thoughts, your love, your little joys and in every step you take.<br> He created you, guides you and loves you endlessly.<br> WELL actually he led you here for a reason, just to remind you that you're never alone. <br>Remember you're always loved by god and by ME❤️</P></center>
+   <center>
+    <img width="500px" src="god popup.jpeg" alt="gods msg">
+   </center>
+   <br>
+   
+<div class="divine-box">
+
+    <h2>✨ A Little Message From God ✨</h2>
+
+    <p>Choose someone to receive a little blessing.</p>
+
+    <select id="godSelect">
+        <option value="All">Choose Your Fav Devine🪔</option>
+        <option value="Bhagavad Gita">Bhagavad Gita</option>
+        <option value="Shiva">Lord Shiva</option>
+        <option value="Shakti">Shakti</option>
+        <option value="Krishna">Lord Krishna</option>
+        <option value="Radha">Radha</option>
+        <option value="Lakshmi">Goddess Lakshmi</option>
+        <option value="Jesus">Jesus</option>
+        <option value="Allah">Allah</option>
+        <option value="Buddha">Buddha</option>
+        <option value="Murugan">Lord Murugan</option>
+        <option value="Ganesha">Lord Ganesha</option>
+        <option value="Perumal">Lord Perumal</option>
+        <option value="Hanuman">Lord Hanuman</option>
+        <option value="Durga">Goddess Durga</option>
+        <option value="Kali">Goddess Kali</option>
+    </select>
+
+    <div id="divineMessage">
+        Your little divine reminder is waiting ❤️
+    </div>
+
+    <button onclick="generateMessage()">
+        Give me my blessing ❤️
+    </button>
+
+</div>
+
+<style>
+.divine-box {
+    text-align: center;
+    padding: 25px;
+    background: lavenderblush;
+    border-radius: 20px;
+    max-width: 450px;
+    margin: auto;
+}
+
+.divine-box h2 {
+    color: #9b4b79;
+}
+
+.divine-box select {
+    padding: 10px;
+    border-radius: 10px;
+    margin: 15px;
+}
+
+#divineMessage {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 15px 0;
+    color: #784568;
+    font-size: 17px;
+    min-height: 50px;
+}
+
+.divine-box button {
+    background: #d66ba0;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+</style>
+
+<script>
+
+const divineMessages = {
+
+"Bhagavad Gita": [
+"Everything happens in its own time.",
+"Do your best and trust the journey.",
+"Don't worry about tomorrow.",
+"Keep faith, even when things are difficult.",
+"Your efforts will never go to waste.",
+"Every day is a fresh beginning.",
+"Stay calm. Everything has its time.",
+"Let go of what you cannot control.",
+"Have faith in yourself.",
+"God is guiding your way."
+],
+
+"Shiva": [
+"Mahadev is with you. Be fearless.",
+"Let go. Find your peace.",
+"Every ending brings a new beginning.",
+"May Shiva take away your worries.",
+"Stay strong. Better days are coming.",
+"Even darkness cannot last forever.",
+"Trust the process of life.",
+"May Mahadev bless your path.",
+"Keep calm and believe in yourself.",
+"Om Namah Shivaya. You are blessed."
+],
+
+"Shakti": [
+"May the Mother's strength be with you.",
+"You are stronger than you think.",
+"Never lose your inner light.",
+"May Shakti protect you always.",
+"Be brave. You can do this.",
+"May love and courage surround you.",
+"Keep your heart strong.",
+"You are never without her blessings.",
+"Let hope lead your way.",
+"May divine energy guide you."
+],
+
+"Krishna": [
+"Smile. Krishna is with you.",
+"Leave your worries at His feet.",
+"Everything will fall into place.",
+"Trust Krishna's timing.",
+"Let your heart be filled with love.",
+"Don't worry. Keep smiling.",
+"Krishna knows what your heart needs.",
+"Have faith. You are never alone.",
+"May His love bring you peace.",
+"Keep going. He is guiding you."
+],
+
+"Radha": [
+"May your heart always know love.",
+"Love makes everything beautiful.",
+"Keep your heart gentle.",
+"You are surrounded by divine love.",
+"May happiness find your heart.",
+"Let love guide your way.",
+"May Radha bless you with peace.",
+"Never stop spreading kindness.",
+"Your heart deserves peace.",
+"May your days bloom with love."
+],
+
+"Lakshmi": [
+"May prosperity find your home.",
+"Good fortune is coming your way.",
+"May your efforts bring success.",
+"Be grateful for every little blessing.",
+"May Lakshmi bless your family.",
+"May abundance fill your life.",
+"Your hard work will bloom.",
+"May peace and wealth find you.",
+"Good things are on their way.",
+"May your home always be happy."
+],
+
+"Jesus": [
+"You are deeply loved.",
+"God is always with you.",
+"Have faith. Better days are coming.",
+"You are never alone.",
+"God hears every prayer.",
+"Let your heart rest in His love.",
+"May peace find you today.",
+"Keep believing. Keep hoping.",
+"God knows what is in your heart.",
+"You are always in His care."
+],
+
+"Allah": [
+"Allah is always near.",
+"Have patience. Better days will come.",
+"Never lose hope in Allah's mercy.",
+"May Allah protect you always.",
+"Keep praying. Keep believing.",
+"Allah knows what is best for you.",
+"May peace fill your heart.",
+"Trust Allah's timing.",
+"His mercy is always greater.",
+"May Allah bless your journey."
+],
+
+"Buddha": [
+"Peace begins within you.",
+"Take one day at a time.",
+"Be gentle with yourself.",
+"Let your worries go.",
+"Choose kindness every day.",
+"Every moment is a new beginning.",
+"Keep your mind peaceful.",
+"Good things take time.",
+"Breathe. You are doing okay.",
+"Let your heart find peace."
+],
+
+"Murugan": [
+"May Murugan give you courage.",
+"Fear nothing. Vel Vel Muruga!",
+"May His Vel guide your way.",
+"Keep going. You are stronger.",
+"May Murugan remove your obstacles.",
+"Victory comes with courage.",
+"May His blessings protect you.",
+"Stay brave. You can do this.",
+"May your path be filled with success.",
+"Vel Vel Muruga! Have faith."
+],
+
+"Ganesha": [
+"New beginnings are waiting for you.",
+"May Ganesha remove your obstacles.",
+"Good things are coming your way.",
+"Every problem has a solution.",
+"May success find you.",
+"Don't be afraid to start again.",
+"May wisdom guide your steps.",
+"One step at a time. Keep going.",
+"May Ganesha bless your journey.",
+"Your new beginning awaits."
+],
+
+"Perumal": [
+"May Narayana guide your steps.",
+"Trust in His divine protection.",
+"May peace stay in your heart.",
+"Everything has its own time.",
+"May Perumal bless your home.",
+"You are always in His care.",
+"Keep faith. Better days await.",
+"May His blessings surround you.",
+"Let your heart rest in devotion.",
+"May Narayana guide your journey."
+],
+
+"Hanuman": [
+"Be brave. Hanuman is with you.",
+"May courage fill your heart.",
+"Never give up. Keep going.",
+"May Hanuman protect you always.",
+"You are stronger than your fears.",
+"Have faith. Be fearless.",
+"May strength be with you.",
+"Keep your heart full of devotion.",
+"May Hanuman guide your way.",
+"Jai Hanuman! Stay strong."
+],
+
+"Durga": [
+"May Maa Durga protect you.",
+"Be brave. You are blessed.",
+"May strength always be with you.",
+"You can overcome this.",
+"May the Mother's love surround you.",
+"Fear less. Believe more.",
+"May Durga guide your path.",
+"Stay strong. Better days await.",
+"Her blessings are always with you.",
+"May peace fill your heart."
+],
+
+"Kali": [
+"Be fearless. You are protected.",
+"May Maa Kali give you strength.",
+"Let go. A new beginning awaits.",
+"Don't be afraid of change.",
+"May courage guide your heart.",
+"Leave the past behind.",
+"May divine protection surround you.",
+"Stay strong through every change.",
+"May Maa Kali bless your journey.",
+"Every new beginning brings hope."
+]
+
+};
+
+function generateMessage() {
+
+    const selectedGod =
+        document.getElementById("godSelect").value;
+
+    let messageList;
+
+    if (selectedGod === "All") {
+        messageList = Object.values(divineMessages).flat();
+    } else {
+        messageList = divineMessages[selectedGod];
+    }
+
+    const randomIndex =
+        Math.floor(Math.random() * messageList.length);
+
+    document.getElementById("divineMessage").innerText =
+        messageList[randomIndex];
+
+}
+
+</script>
+<br>
+<br>
+<br>
+<br>
+<hr>
+<p><h3>Hope you have got your blessings from god and bruhh it happened because of me, so dont forget your friend ELAKKIYA</h3></p>
+
+<div class="love-box">
+
+    <h2>🦢 Too soon for this advice😒 <br>
+        But still I wanna help, soooo TAP BELOW🦢</h2>
+
+    <div id="loveMessage">
+        kadhaluku mariyadhai🫡
+    </div>
+
+    <button onclick="generateLoveAdvice()">
+        Give me love advice🌹
+    </button>
+
+</div>
+
+<style>
+.love-box {
+    text-align: center;
+    padding: 25px;
+    background: #fff0f5;
+    border-radius: 20px;
+    max-width: 450px;
+    margin: auto;
+}
+
+.love-box h2 {
+    color: #ae5050;
+}
+
+#loveMessage {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 20px 0;
+    color: #5e4b9d;
+    font-size: 17px;
+    min-height: 60px;
+    line-height: 1.6;
+}
+
+.love-box button {
+    background: #d1bf67;
+    color: rgb(10, 1, 1);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.love-box button:hover {
+    background: #c45b85;
+}
+</style>
+
+<script>
+
+const loveAdvice = [
+
+"Never beg someone to choose you. Love should be mutual.",
+"Communication can save a beautiful relationship.",
+"Never lose yourself while loving someone.",
+"Someone who truly cares will respect your feelings.",
+"Love is not about being perfect. It is about understanding.",
+"Never confuse attention with genuine affection.",
+"Take your time. Beautiful connections cannot be rushed.",
+"Your feelings deserve to be heard.",
+"Never let a crush make you forget your worth.",
+"Healthy love feels safe, not confusing.",
+
+"Listen to understand, not just to reply.",
+"Never be afraid to express how you feel.",
+"Small efforts can mean more than expensive gifts.",
+"Trust takes time. Let it grow naturally.",
+"Never make someone feel small to feel important.",
+"Love should bring happiness, not constant fear.",
+"Respect is just as important as affection.",
+"Be honest, even when conversations are difficult.",
+"Never force a connection that isn't mutual.",
+"Sometimes the best love begins with friendship.",
+
+"Do not change your personality to impress someone.",
+"Someone who values you will respect your boundaries.",
+"Give people space to be themselves.",
+"Never let jealousy replace trust.",
+"Apologising sincerely is a beautiful thing.",
+"Learn to appreciate the little things.",
+"Love is shown through actions, not just words.",
+"Do not make promises you cannot keep.",
+"Be someone's peace, not their pressure.",
+"Never ignore red flags just because you like someone.",
+
+"Love yourself even when nobody is choosing you.",
+"Do not rush into a relationship just because others are.",
+"Being single is not being incomplete.",
+"A healthy relationship allows both people to grow.",
+"Never feel guilty for having boundaries.",
+"Be kind, but never tolerate disrespect.",
+"Do not expect someone to read your mind.",
+"Make time for your own dreams too.",
+"Real affection does not need constant proving.",
+"Choose someone who respects your individuality.",
+
+"Never play with someone's feelings.",
+"Be clear about your intentions.",
+"Love should never feel like a competition.",
+"Do not compare your relationship with someone else's.",
+"Give compliments sincerely.",
+"Learn to talk through disagreements calmly.",
+"Never use silence to punish someone.",
+"Remember important little things about each other.",
+"Be patient with each other's growth.",
+"Kindness makes love beautiful.",
+
+"Never settle for disrespect just to avoid loneliness.",
+"Your happiness should not depend entirely on another person.",
+"Do not confuse butterflies with compatibility.",
+"Let people show you who they really are.",
+"Be proud of the person you are becoming.",
+"Never sacrifice your values to impress someone.",
+"Healthy love has room for personal space.",
+"Listen when someone tells you how they feel.",
+"Do not make someone responsible for all your happiness.",
+"Choose honesty over temporary comfort.",
+
+"A good relationship is built by two people trying.",
+"Never assume. Ask and communicate.",
+"Little acts of appreciation matter.",
+"Love should never require you to hide who you are.",
+"Give affection without expecting perfection.",
+"Never rush someone into expressing feelings.",
+"Respect a no, even when it disappoints you.",
+"Sometimes letting go is an act of self-respect.",
+"Be emotionally honest with yourself.",
+"Do not chase someone who repeatedly disrespects you.",
+
+"Celebrate each other's achievements.",
+"Learn each other's ways of expressing care.",
+"Never make fun of someone's insecurities.",
+"Be supportive of each other's goals.",
+"Forgiveness and trust are not the same thing.",
+"Do not let arguments become personal attacks.",
+"Love is also about friendship and laughter.",
+"Be consistent, not just charming.",
+"Never mistake controlling behaviour for care.",
+"Give each other room to grow.",
+
+"Someone's inability to love you does not reduce your worth.",
+"Never feel pressured to confess your feelings.",
+"Let connections develop naturally.",
+"Do not romanticise being treated badly.",
+"Be the kind of person who makes others feel respected.",
+"Love is not about winning someone.",
+"Choose peace over unnecessary drama.",
+"Never abandon your interests for a relationship.",
+"Be gentle with your own heart.",
+"Remember, you deserve love that feels kind, safe and mutual."
+
+];
+
+function generateLoveAdvice() {
+
+    const randomIndex = Math.floor(
+        Math.random() * loveAdvice.length
+    );
+
+    document.getElementById("loveMessage").innerText =
+        loveAdvice[randomIndex];
+
+}
+
+</script>
+
+
+<hr>
+
+<br>
+<br>
+<br>
+<h1>#SELF PRAISE</h1>
+<p><h1>DONE AND DUSTED BY AUTHOR ELAKKIYA😹😸</h1></p>
+</body>
+</html>
